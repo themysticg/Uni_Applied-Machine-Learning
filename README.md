@@ -12,8 +12,13 @@ Coursework and practical exercises for COM6302 Applied Machine Learning.
 - [Week 11 - Multinomial Naive Bayes for spam](Class_Exercises/Week11/multinomial_naive_bayes.ipynb)
 - [Week 11 - Bernoulli Naive Bayes for emails](Class_Exercises/Week11/bernoulli_naive_bayes.ipynb)
 - [Week 11 - Bernoulli Naive Bayes using the slide dataset](Class_Exercises/Week11/bernoulli_spam_ham_csv.ipynb)
+- [Week 11 session 2 - Support Vector Machine exercises](Class_Exercises/Week11/svm_session2.ipynb)
 
-## Latest progress - 30 November 2026
+## Latest progress - 1 December 2026
+
+Completed the Week 11 session 2 Support Vector Machine exercises using RBF and polynomial kernels on synthetic data and a linear classifier on the breast-cancer dataset. Each example includes commented code, a decision-boundary plot and evaluation on held-out test data.
+
+## Earlier progress - 30 November 2026
 
 Completed the Week 11 session 1 Naive Bayes exercises: Gaussian classification of Iris flowers, Multinomial classification of sample messages, and Bernoulli classification of emails. The Bernoulli exercises use both the supplied `emails.zip` and the 5,171-row `spam_ham_dataset.csv` named in the slides. Each notebook contains commented code and evaluation results calculated when run.
 
