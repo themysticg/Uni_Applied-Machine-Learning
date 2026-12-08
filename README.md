@@ -13,8 +13,13 @@ Coursework and practical exercises for COM6302 Applied Machine Learning.
 - [Week 11 - Bernoulli Naive Bayes for emails](Class_Exercises/Week11/bernoulli_naive_bayes.ipynb)
 - [Week 11 - Bernoulli Naive Bayes using the slide dataset](Class_Exercises/Week11/bernoulli_spam_ham_csv.ipynb)
 - [Week 11 session 2 - Support Vector Machine exercises](Class_Exercises/Week11/svm_session2.ipynb)
+- [Week 12 session 1 - Generative AI exercises and ethics discussion](Class_Exercises/Week12/README.md)
 
-## Latest progress - 1 December 2026
+## Latest progress - 7 December 2026
+
+Added the Week 12 LoRA emotion classifier, Reuters neural-network and text-generation exercises, and notes for the ethics discussion. See the Week 12 README for model downloads, training options and the separate Python environment.
+
+## Earlier progress - 1 December 2026
 
 Completed the Week 11 session 2 Support Vector Machine exercises using RBF and polynomial kernels on synthetic data and a linear classifier on the breast-cancer dataset. Each example includes commented code, a decision-boundary plot and evaluation on held-out test data.
 
