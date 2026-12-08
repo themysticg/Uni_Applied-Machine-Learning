@@ -14,8 +14,13 @@ Coursework and practical exercises for COM6302 Applied Machine Learning.
 - [Week 11 - Bernoulli Naive Bayes using the slide dataset](Class_Exercises/Week11/bernoulli_spam_ham_csv.ipynb)
 - [Week 11 session 2 - Support Vector Machine exercises](Class_Exercises/Week11/svm_session2.ipynb)
 - [Week 12 session 1 - Generative AI exercises and ethics discussion](Class_Exercises/Week12/README.md)
+- [Week 12 session 2 - Build a tiny Transformer language model](Class_Exercises/Week12/tiny_transformer_session2.ipynb)
 
-## Latest progress - 7 December 2026
+## Latest progress - 8 December 2026
+
+Completed the Week 12 session 2 exercise: a commented PyTorch notebook that prepares a small corpus, trains a tiny Transformer to predict the next word and generates text. It runs with the Week 12 environment and requires no model download.
+
+## Earlier progress - 7 December 2026
 
 Added the Week 12 LoRA emotion classifier, Reuters neural-network and text-generation exercises, and notes for the ethics discussion. See the Week 12 README for model downloads, training options and the separate Python environment.
 
